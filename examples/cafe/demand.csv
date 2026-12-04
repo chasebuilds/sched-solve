@@ -1,0 +1,37 @@
+day,start,end,role,required
+# Weekdays: morning rush, lunch, quiet afternoon, close
+mon,07:00,11:00,barista,2
+mon,11:00,14:00,barista,2
+mon,14:00,19:00,barista,1
+mon,07:00,19:00,cashier,1
+mon,07:00,15:00,lead,1
+tue,07:00,11:00,barista,2
+tue,11:00,19:00,barista,1
+tue,07:00,19:00,cashier,1
+tue,07:00,15:00,lead,1
+wed,07:00,11:00,barista,2
+wed,11:00,19:00,barista,1
+wed,07:00,19:00,cashier,1
+wed,07:00,15:00,lead,1
+thu,07:00,11:00,barista,2
+thu,11:00,19:00,barista,1
+thu,07:00,19:00,cashier,1
+thu,07:00,15:00,lead,1
+fri,07:00,11:00,barista,2
+fri,11:00,14:00,barista,2
+fri,14:00,20:00,barista,1
+fri,07:00,20:00,cashier,1
+fri,07:00,15:00,lead,1
+fri,16:00,20:00,lead,1
+# Weekend brunch peak
+sat,08:00,10:00,barista,1
+sat,10:00,14:00,barista,2
+sat,14:00,18:00,barista,1
+sat,08:00,18:00,cashier,1
+sat,10:00,14:00,cashier,2
+sat,09:00,15:00,lead,1
+sun,08:00,10:00,barista,1
+sun,10:00,14:00,barista,2
+sun,14:00,17:00,barista,1
+sun,08:00,17:00,cashier,1
+sun,09:00,15:00,lead,1

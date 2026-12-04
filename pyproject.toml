@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sched-solve"
+version = "0.1.0"
+description = "Staff shift scheduler for small shops: constraint model, own local-search solver, exact and CP-SAT baselines."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "chasebuilds" }]
+requires-python = ">=3.11"
+dependencies = []
+keywords = ["scheduling", "rostering", "local search", "constraint", "shift"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.optional-dependencies]
+cpsat = ["ortools>=9.10"]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+sched-solve = "sched_solve.cli:main"
+
+[project.urls]
+Repository = "https://github.com/chasebuilds/sched-solve"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+extend-exclude = ["out", "build"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4"]
+ignore = ["SIM108"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/sched_solve/report.py" = ["E501"]

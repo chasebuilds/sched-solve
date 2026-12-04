@@ -1,0 +1,12 @@
+id,name,roles,min_hours,max_hours,hourly_cost,mon,tue,wed,thu,fri,sat,sun,time_off,prefers,avoid_closing,minor
+B01,Marlo Fairweather,barista|lead,24,40,21,all,all,all,all,all,-,-,,morning,no,no
+B02,Juniper Ashgrove,barista,16,32,17,06:30-15:00,06:30-15:00,-,06:30-15:00,06:30-15:00,all,all,,morning,yes,no
+B03,Orrin Kettleby,barista|cashier,20,32,17,12:00-20:00,12:00-20:00,12:00-20:00,-,12:00-20:00,all,all,2026-01-08,evening,no,no
+B04,Wren Larkspur,barista,12,24,16,-,all,all,all,-,all,all,,,no,no
+C01,Calla Mossbank,cashier,16,28,16,all,all,all,all,all,-,all,,midday,yes,no
+C02,Rowan Pebbleton,cashier|barista,0,18,14,15:00-20:00,15:00-20:00,-,15:00-20:00,15:00-20:00,08:00-20:00,08:00-20:00,,evening,no,yes
+L01,Tamsin Oakhurst,lead|barista,24,40,23,all,all,all,-,all,all,-,,,no,no
+L02,Galen Rookwood,lead|cashier,16,32,22,-,all,all,all,all,all,all,2026-01-10,,yes,no
+B05,Hollis Brindle,barista|cashier,16,32,17,all,all,all,all,all,-,all,,,no,no
+C03,Sable Nettlefold,cashier,12,24,15,all,-,all,all,all,all,all,,evening,no,no
+B06,Iris Dunmore,barista,20,36,18,all,all,-,all,all,all,-,2026-01-06,,no,no

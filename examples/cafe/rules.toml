@@ -1,0 +1,46 @@
+# Example rules. Every number here is configurable and is NOT legal advice.
+# Check the labor law that applies to your shop.
+
+[horizon]
+start_date = 2026-01-05
+days = 7
+
+[shifts]
+min_hours = 3
+max_hours = 8
+length_step_minutes = 30
+
+[rest]
+min_rest_hours = 10   # no "clopening"
+max_consecutive_days = 5
+
+[breaks]
+required_over_hours = 6
+break_minutes = 30
+
+[hours]
+max_weekly_hours = 48
+overtime_threshold_hours = 40   # example threshold, configurable
+overtime_multiplier = 1.5
+
+[minors]
+max_hours_per_day = 8
+max_hours_per_week = 18
+
+[coverage]
+mode = "hard"   # "hard": unmet demand is a violation; "soft": only a penalty
+
+[weights]
+cost = 1
+preference = 15
+avoid_closing = 20
+fairness_weekend = 40
+fairness_closing = 40
+under_coverage = 500
+over_coverage = 4
+min_hours = 10
+
+[solver]
+iterations = 100000
+seed = 1
+history = 400
