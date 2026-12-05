@@ -244,6 +244,10 @@ examples/cafe/   a hand-written example shop
 eval/results.md  benchmark output
 ```
 
+## Related projects
+
+- [payroll-check](https://github.com/chasebuilds/payroll-check): checks the pay that the scheduled hours turn into: overtime, regular rate, rounding and breaks.
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
