@@ -249,6 +249,7 @@ eval/results.md  benchmark output
 - [payroll-check](https://github.com/chasebuilds/payroll-check): checks the pay that the scheduled hours turn into: overtime, regular rate, rounding and breaks.
 - [sla-calc](https://github.com/chasebuilds/sla-calc): business-hours SLA clocks for support tickets, same calendar ideas applied to response times.
 - [erlang-staff](https://github.com/chasebuilds/erlang-staff): contact-center staffing with Erlang C and Erlang A
+- [pto-ledger](https://github.com/chasebuilds/pto-ledger): PTO and leave accrual engine with explained ledger lines
 
 ## License
 
