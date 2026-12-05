@@ -1,6 +1,7 @@
 """Moves keep hard feasibility, incremental objective matches the full one, exact optimum, determinism."""
 
 import random
+import zlib
 
 import pytest
 from conftest import MON, make, staff
@@ -17,7 +18,7 @@ def staff_side(inst, sched):
     return [v for v in checker.check(inst, to_rows(inst, sched)) if v.code != "COVERAGE"]
 
 
-@pytest.fixture(scope="module")
+@pytest.fixture
 def built():
     inst = generate.instance(8, 1, seed=3)
     st = State(inst)
@@ -31,7 +32,7 @@ def built():
 @pytest.mark.parametrize("name", sorted(MOVES))
 def test_every_move_keeps_feasibility_or_is_rejected(built, name):
     inst, st = built
-    rng = random.Random(hash(name) % 1000)
+    rng = random.Random(zlib.crc32(name.encode()) % 1000)
     fn = MOVES[name][0]
     kept_any = rejected_any = False
     for _ in range(400):
