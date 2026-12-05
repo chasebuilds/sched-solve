@@ -251,6 +251,7 @@ eval/results.md  benchmark output
 - [erlang-staff](https://github.com/chasebuilds/erlang-staff): contact-center staffing with Erlang C and Erlang A
 - [pto-ledger](https://github.com/chasebuilds/pto-ledger): PTO and leave accrual engine with explained ledger lines
 - [oncall-rot](https://github.com/chasebuilds/oncall-rot): on-call rotation planner with fairness balancing and ICS export
+- [route-opt](https://github.com/chasebuilds/route-opt): multi-vehicle routing with capacity and time windows
 
 ## License
 
