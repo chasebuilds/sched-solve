@@ -252,6 +252,7 @@ eval/results.md  benchmark output
 - [pto-ledger](https://github.com/chasebuilds/pto-ledger): PTO and leave accrual engine with explained ledger lines
 - [oncall-rot](https://github.com/chasebuilds/oncall-rot): on-call rotation planner with fairness balancing and ICS export
 - [route-opt](https://github.com/chasebuilds/route-opt): multi-vehicle routing with capacity and time windows
+- [shift-swap](https://github.com/chasebuilds/shift-swap): shift swap and pickup rules engine
 
 ## License
 
